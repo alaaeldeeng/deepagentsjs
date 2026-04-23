@@ -45,7 +45,7 @@
     "langchain": "1.2.26",
     "micromatch": "^4.0.8",
     "uuid": "^13.0.0",
-    "yaml": "^2.8.2",
+    "yaml": "^2.8.3",
     "zod": "^4.3.6"
   },
   "devDependencies": {
@@ -60,7 +60,7 @@
     "@vitest/coverage-v8": "^4.0.18",
     "@vitest/ui": "^4.0.18",
     "dotenv": "^17.2.4",
-    "langsmith": "^0.5.4",
+    "langsmith": "^0.5.19",
     "tsdown": "^0.20.3",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
